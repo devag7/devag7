@@ -4,14 +4,15 @@
 
 AEOLedger measures how often ChatGPT, Claude, Perplexity and Gemini name a software company for real buyer questions, then fixes why they don't: crawler access, rendering, structured data and the pages they cite. I'm a full-stack and applied AI engineer in Bengaluru, India, and I also build and ship my own products as [DevShipIt](https://devshipit.com).
 
-[aeoledger.com](https://aeoledger.com) | [me.devshipit.com](https://me.devshipit.com) | [devshipit.com](https://devshipit.com) | [LinkedIn](https://www.linkedin.com/in/devagarwalla) | [npm](https://www.npmjs.com/package/linkedin-mcp-tools) | hello@devshipit.com
+[aeoledger.com](https://aeoledger.com) | [me.devshipit.com](https://me.devshipit.com) | [devshipit.com](https://devshipit.com) | [LinkedIn](https://www.linkedin.com/in/devagarwalla) | [npm](https://www.npmjs.com/~devag7) | hello@devshipit.com
 
 ## What I've shipped
 
 | Project | What it is | Links |
 | --- | --- | --- |
 | **JantaHR** | HR and payroll for Indian companies: PF, ESI, professional tax, LWF and TDS every month, filing-ready files and a compliance calendar. Open source under AGPL-3.0. | [Live](https://jantahr.devshipit.com) / [Case study](https://devshipit.com/work/jantahr/) / [Source](https://github.com/devag7/jantahr) |
-| **linkedin-mcp** | A 36-tool LinkedIn integration for AI assistants (MCP), with caching, rate limiting and retries. Published as `linkedin-mcp-tools`. | [npm](https://www.npmjs.com/package/linkedin-mcp-tools) / [Case study](https://devshipit.com/work/linkedin-mcp/) / [Source](https://github.com/devag7/linkedin-mcp) |
+| **Indian Option MCP** | A free, open-source MCP server for Indian options (NSE F&O): live option chains, Greeks, 34 strategies, OI, max pain and IV against realised volatility, inside any AI assistant. Published as `indian-option-mcp`. | [npm](https://www.npmjs.com/package/indian-option-mcp) / [Case study](https://devshipit.com/work/indian-option-mcp/) / [Source](https://github.com/devag7/Indian-Option-MCP) |
+| **linkedin-mcp** | A 24-tool LinkedIn integration for AI assistants (MCP), with a built-in safety layer and gated writes. Published as `linkedin-mcp-tools`. | [npm](https://www.npmjs.com/package/linkedin-mcp-tools) / [Case study](https://devshipit.com/work/linkedin-mcp/) / [Source](https://github.com/devag7/linkedin-mcp) |
 | **RentWise** | A rental platform for Bangalore with automated listing collection, real-time updates, map search and role-based access. | [Case study](https://devshipit.com/work/rentwise/) / [Source](https://github.com/devag7/rentwise) |
 | **ISP Evidence** | An Android app that logs connection drops, latency and jitter, then exports a PDF report for an ISP complaint. In testing on Google Play. | [Case study](https://devshipit.com/work/isp-evidence/) |
 | **devshipit.com** | My product site: a Cloudflare Worker with a public JSON API (OpenAPI 3.1), an MCP server, a CLI and Markdown for every page. | [Site](https://devshipit.com) / [Developer docs](https://devshipit.com/developers/) / [Source](https://github.com/devag7/devshipit) |
