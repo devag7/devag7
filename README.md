@@ -11,6 +11,7 @@
   <a href="https://www.linkedin.com/in/devagarwalla"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/DevAgarwalla"><img src="https://img.shields.io/badge/@DevAgarwalla-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.npmjs.com/~devag7"><img src="https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm" /></a>
+  <a href="https://github.com/sponsors/devag7"><img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=flat-square&logo=githubsponsors&logoColor=white" alt="Sponsor" /></a>
   <a href="mailto:hello@devshipit.com"><img src="https://img.shields.io/badge/hello@devshipit.com-555?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
 </p>
 
